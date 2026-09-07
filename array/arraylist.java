@@ -14,5 +14,7 @@ class Arraylist{
         System.out.print(aman);
 
         
+
+        
     }
 }

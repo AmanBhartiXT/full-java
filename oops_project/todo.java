@@ -1,8 +1,8 @@
 import java.util.*;
 
 public class todo{
-    Scanner sc = new Scanner(System.in);
-    ArrayList<String> work = new ArrayList<>();
+    private Scanner sc = new Scanner(System.in);
+    private ArrayList<String> work = new ArrayList<>();
 
     public void addtask(){
         System.out.print("enter the task to add --- ");

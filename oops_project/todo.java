@@ -40,9 +40,6 @@ public class todo{
        
     }
 
-
-
-
 }
 
 class full{
@@ -50,39 +47,48 @@ class full{
         Scanner mx = new Scanner(System.in);
         todo aman = new todo();
         int choice;
-
-      
-        while (true) {
-            System.out.println("\n---- MENU ----");
-            System.out.println("1. Add a new task");
-            System.out.println("2. Display All Task");
-            System.out.println("3. Update Task");
-            System.out.println("4. delete a task");
-            System.out.println("5. exit ");
-            System.out.print("make your choice ---- ");
-
-            choice = mx.nextInt();
-            mx.nextLine(); // consume newline
-
-            if (choice == 1) {
-                aman.addtask();
-            } else if (choice == 2) {
-                aman.display();
-            } else if (choice == 3) {
-                aman.update();
-             
-            } else if (choice==4){
-                aman.delete();
-               
+        boolean a = true;
+        while(a){
+        try{
+            while (true) {
+                System.out.println("\n---- MENU ----");
+                System.out.println("1. Add a new task");
+                System.out.println("2. Display All Task");
+                System.out.println("3. Update Task");
+                System.out.println("4. delete a task");
+                System.out.println("5. exit ");
+                System.out.print("make your choice ---- ");
+    
+                choice = mx.nextInt();
+                mx.nextLine(); // consume newline
+                switch (choice) {
+                    case 1:
+                        aman.addtask();
+                        break;
+                    case 2:
+                        aman.display();
+                        break;   
+                    case 3:
+                        aman.update();
+                        break;
+                    case 4:
+                        aman.delete();
+                        break;
+                    case 5:
+                        break;        
+                    default:
+                        System.out.println("enter a valid choice");
+                        break;
+                }
             }
-            else if (choice == 5){
-                System.out.println("exiting program .......");
-                break;
-            }
-            else{
-                System.out.println("invalid choice ");
-            }
+        } 
+         catch (InputMismatchException e) {
+            System.out.println("invalid input!");
+            
         }
+        a = false;
+
+    }
 
 
     }
